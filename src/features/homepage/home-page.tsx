@@ -287,6 +287,7 @@ export function HomePage() {
             <div className="flex items-center justify-end gap-2">
               <button
                 className="relative overflow-hidden whitespace-nowrap rounded-xl border border-[#d5dcf5] bg-white px-4 py-2 text-sm font-semibold text-[#27469a] transition-colors duration-300 before:absolute before:inset-0 before:-translate-x-full before:bg-[#27469a] before:transition-transform before:duration-300 before:content-[''] hover:text-white hover:before:translate-x-0"
+                onClick={() => navigate('/login')}
                 type="button"
               >
                 <span className="relative z-10">{t.consult}</span>
